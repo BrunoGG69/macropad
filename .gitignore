@@ -1,0 +1,12 @@
+*.lck
+~*.lck
+_autosave-*
+*-backups/
+*.bak
+fp-info-cache
+*.kicad_prl
+.history/
+
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,7 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"D1, D10, D11, D2, D3, D4, D5, D6, D7, D8, D9",D_SOD-123,11,1N4148W,C81598
+J1,SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm,1,Conn_01x02,
+"SW1, SW10, SW11, SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9",SW_MX_1u_PCB,11,SW_Push,
+SW12,SW_Slide_SPDT_Angled_CK_OS102011MA1Q,1,SW_SPDT,
+SW13,EC11E_Switch_Vertical,1,RotaryEncoder_Switch,
+U1,XIAO-nRF52840-SMD-VBAT-TH,1,XIAO-nRF52840-SMD,

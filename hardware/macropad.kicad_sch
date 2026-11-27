@@ -599,7 +599,7 @@
 					)
 				)
 			)
-			(property "Value" "1N4148W"
+			(property "Value" "1N4148"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -609,7 +609,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SOD-123"
+			(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 				(at 0 -4.445 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2916,7 +2916,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 162.56 82.5501 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2927,7 +2927,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 155.575 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2982,7 +2982,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 160.02 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -3537,7 +3537,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 162.56 62.2301 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3548,7 +3548,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 155.575 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3603,7 +3603,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 160.02 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -3743,7 +3743,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 190.5 62.2301 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3754,7 +3754,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 183.515 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3809,7 +3809,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 187.96 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -3858,7 +3858,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 190.5 82.5501 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3869,7 +3869,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 183.515 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3924,7 +3924,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 187.96 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -4246,7 +4246,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 217.17 102.8701 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4257,7 +4257,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 210.185 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4312,7 +4312,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 214.63 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -4361,7 +4361,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 162.56 102.8701 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4372,7 +4372,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 155.575 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4427,7 +4427,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 160.02 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -4645,7 +4645,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 162.56 123.1901 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4656,7 +4656,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 155.575 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4711,7 +4711,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 160.02 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -5200,7 +5200,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 190.5 102.8701 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5211,7 +5211,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 183.515 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5266,7 +5266,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 187.96 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -5393,7 +5393,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 217.17 82.5501 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5404,7 +5404,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 210.185 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5459,7 +5459,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 214.63 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -5610,7 +5610,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "macropad:XIAO-nRF52840-SMD-VBAT-TH"
+		(property "Footprint" "macropad:XIAO-nRF52840-THT-VBAT"
 			(at 100.33 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5843,7 +5843,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 217.17 62.2301 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5854,7 +5854,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 210.185 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5909,7 +5909,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 214.63 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -5958,7 +5958,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148"
 			(at 217.17 123.1901 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5969,7 +5969,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 210.185 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6024,7 +6024,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" ""
 			(at 214.63 124.46 90)
 			(hide yes)
 			(show_name no)
